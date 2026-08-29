@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+node_modules/
+build/
+.gradle/
+*.log
+runs/*.local.*
+.DS_Store
